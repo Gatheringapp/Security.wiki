@@ -30,3 +30,19 @@ This is what the certificate authority mechanism is intended to prevent. A certi
 * Common Computing Security Standards Forum (CCSF) – In 2009 the CCSF was founded to promote industry standards that protect end users. Comodo Group CEO Melih Abdulhayoğlu is considered the founder of the CCSF.[23]
 * CA/Browser Forum – In 2005, a new consortium of Certificate Authorities and web browser vendors was formed to promote industry standards and baseline requirements for internet security. Comodo Group CEO Melih Abdulhayoğlu organized the first meeting and is considered the founder of the CA/Browser Forum.[24][25]
 
+## Public Key Certificate
+
+Contents of a typical digital certificate:
+
+* Serial Number: Used to uniquely identify the certificate.
+* Subject: The person, or entity identified.
+* Signature Algorithm: The algorithm used to create the signature.
+* Signature: The actual signature to verify that it came from the issuer.
+* Issuer: The entity that verified the information and issued the certificate.
+* Valid-From: The date the certificate is first valid from.
+* Valid-To: The expiration date.
+* Key-Usage: Purpose of the public key (e.g. encipherment, signature, certificate signing...).
+* Public Key: The public key.
+* Thumbprint Algorithm: The algorithm used to hash the public key certificate.
+* Thumbprint (also known as fingerprint): The hash itself, used as an abbreviated form of the public key certificate.
+
