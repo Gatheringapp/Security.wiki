@@ -19,6 +19,26 @@ Everything in the HTTPS message is encrypted, including the headers, and the req
 ### Server setup
 To prepare a web server to accept HTTPS connections, the administrator must create a public key certificate for the web server. This certificate must be signed by a trusted certificate authority for the web browser to accept it without warning. The authority certifies that the certificate holder is the operator of the web server that presents it. Web browsers are generally distributed with a list of signing certificates of major certificate authorities so that they can verify certificates signed by them.
 
+## Extended Validation Certificate
+
+An Extended Validation Certificate (EV) is a public key certificate requiring verification of the requesting entity's identity by a certificate authority (CA).
+
+Web browsers show the verified legal identity, either before, or instead of, the domain name.
+
+EV certificates are mainly presented by web servers to web browsers for use with SSL/TLS connections. The certificates contain a subject with X.509 OIDs for jurisdictionOfIncorporationCountryName, businessCategory, and serialNumber, with the serialNumber pointing to the ID at the relevant Secretary of State (US) or national government business registrar (outside US), as well as a CA-specific policy identifier so that EV-aware software, such as a web browser, can recognize them.
+
+EV certificates use the same encryption as domain validated certificates: the increase in security is due to the identity validation process, which is indicated inside the certificate by the policy identifier.
+
+The criteria for issuing EV certificates are defined by the Guidelines for Extended Validation, currently (as of November 10, 2015) at version 1.5.7. The guidelines are produced by the CA/Browser Forum, a voluntary organization whose members include leading CAs and vendors of Internet software, as well as representatives from the legal and audit professions.
+
+![firefox](https://upload.wikimedia.org/wikipedia/commons/b/b3/Wikimedia_donation_page_with_extended_validation_certificate_in_firefox.png)
+
+![firefox]
+(https://upload.wikimedia.org/wikipedia/commons/0/00/SSL_Certificate_Info_Box_In_Firefox.png)
+
+![firefox]
+(https://en.wikipedia.org/wiki/File:Firefox_3.0_error_on_svn.boost.org.png)
+
 ## Public Key Certificate
 
 Contents of a typical digital certificate:
