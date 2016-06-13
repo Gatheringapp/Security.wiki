@@ -46,3 +46,18 @@ Contents of a typical digital certificate:
 * Thumbprint Algorithm: The algorithm used to hash the public key certificate.
 * Thumbprint (also known as fingerprint): The hash itself, used as an abbreviated form of the public key certificate.
 
+### Validation levels
+
+1. Domain validation
+Main article: Domain-validated certificate
+A certificate provider will issue a Domain Validation (DV) class certificate to a purchaser if the purchaser can demonstrate one vetting criterion: the right to administratively manage a domain name.
+
+2. Organization validation
+A certificate provider will issue an Organization Validation (OV) class certificate to a purchaser if the purchaser can meet two criteria: the right to administratively manage the domain name in question, and perhaps, the organization's actual existence as a legal entity. A certificate provider publishes its OV vetting criteria through its Certificate Policy.
+
+3. Extended validation
+Main article: Extended Validation Certificate
+To acquire an Extended Validation (EV) certificate, the purchaser must persuade the certificate provider of its legal identity, including manual verification checks by a human. As with OV certificates, a certificate provider publishes its EV vetting criteria through its Certificate Policy.
+
+Browsers will generally offer users a visual indication of the legal identity when a site presents an EV certificate. Most browsers show the legal name before the domain, and use a bright green color to highlight the change. In this way, the user can see the legal identity of the owner has been verified.
+
