@@ -4,5 +4,5 @@
 * Request to Automatic renewal
 * Change account preferences so emails are sent to accounts 
 * Add payment to accounting software
-* Add a calendar notification to update certificates before renewal
-* Brief in support engineer responsible
+* Support engineer should have access to your domain registrar/certificate holder
+* Support engineer should have a calendar reminder, to update certificates before they expire
