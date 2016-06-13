@@ -36,9 +36,6 @@ The criteria for issuing EV certificates are defined by the Guidelines for Exten
 ![firefox]
 (https://upload.wikimedia.org/wikipedia/commons/0/00/SSL_Certificate_Info_Box_In_Firefox.png)
 
-![firefox]
-(https://en.wikipedia.org/wiki/File:Firefox_3.0_error_on_svn.boost.org.png)
-
 ## Public Key Certificate
 
 Contents of a typical digital certificate:
